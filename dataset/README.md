@@ -3,9 +3,9 @@
 ---------
 
 ## TinyPerson V2 (SeaPerson)
-[Offical Site on the way ...](http://vision.ucas.ac.cn/sources) <br/>
-[Baidu Pan](https://pan.baidu.com/s/1xaWLplWRT5dilwOPt8ljqg) password: ppsa<br/>
-[Google Driver on the way...](https://drive.google.com/drive/folders/1K_vFUSxoiEjKXbjQ5LsxbUBRKb_vgXId?usp=sharing)
+[Offical Site on the way ...](unavailable) <br/>
+[Baidu Pan](unavailable)<br/>
+[Google Driver on the way...](unavailable)
 
 > Even most of the instances in our dataset are unidentifiable, and there can be no privacy issues.
 But to deal with privacy issues thoroughly, We must highlight some control terms for the released dataset is released 
@@ -18,7 +18,7 @@ just like other released datasets with human faces:
 The downloaders may be held legally liable if violating the above items.  
 ```
 
-![](../figure/CPR/vis_tiny2_01.jpg)
+unavailable
 
 ## TinyPerson
 
